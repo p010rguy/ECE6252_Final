@@ -1,0 +1,10 @@
+[project]
+name = "gemma-runner"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "accelerate>=1.13.0",
+    "matplotlib>=3.9.0",
+    "torch>=2.11.0",
+    "transformers>=5.5.4",
+]

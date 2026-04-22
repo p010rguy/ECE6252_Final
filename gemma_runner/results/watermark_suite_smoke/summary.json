@@ -1,0 +1,41 @@
+[
+  {
+    "variant": "plain",
+    "watermark_enabled": false,
+    "delta": null,
+    "rows": 2,
+    "usable_rows": 2,
+    "flagged_rows": 0,
+    "flagged_rate": 0.0,
+    "mean_z_score": -0.26462806201248157,
+    "mean_green_fraction": 0.23949579831932774,
+    "mean_words": 95.5,
+    "errors": 0
+  },
+  {
+    "variant": "watermark_delta_2",
+    "watermark_enabled": true,
+    "delta": 2.0,
+    "rows": 2,
+    "usable_rows": 2,
+    "flagged_rows": 0,
+    "flagged_rate": 0.0,
+    "mean_z_score": 1.8523964340873709,
+    "mean_green_fraction": 0.3235294117647059,
+    "mean_words": 90.5,
+    "errors": 0
+  },
+  {
+    "variant": "watermark_delta_5",
+    "watermark_enabled": true,
+    "delta": 5.0,
+    "rows": 2,
+    "usable_rows": 2,
+    "flagged_rows": 2,
+    "flagged_rate": 1.0,
+    "mean_z_score": 5.874742976677091,
+    "mean_green_fraction": 0.4831932773109244,
+    "mean_words": 89.5,
+    "errors": 0
+  }
+]

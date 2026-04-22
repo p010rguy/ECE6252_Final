@@ -1,0 +1,67 @@
+[
+  {
+    "variant": "plain",
+    "watermark_enabled": false,
+    "delta": null,
+    "rows": 12,
+    "usable_rows": 12,
+    "flagged_rows": 0,
+    "flagged_rate": 0.0,
+    "mean_z_score": 0.6410159650938821,
+    "mean_green_fraction": 0.2720125786163522,
+    "mean_words": 113.75,
+    "errors": 0
+  },
+  {
+    "variant": "watermark_delta_2",
+    "watermark_enabled": true,
+    "delta": 2.0,
+    "rows": 12,
+    "usable_rows": 12,
+    "flagged_rows": 1,
+    "flagged_rate": 0.08333333333333333,
+    "mean_z_score": 2.964193732163944,
+    "mean_green_fraction": 0.3519050388668056,
+    "mean_words": 110.5,
+    "errors": 0
+  },
+  {
+    "variant": "watermark_delta_3",
+    "watermark_enabled": true,
+    "delta": 3.0,
+    "rows": 12,
+    "usable_rows": 12,
+    "flagged_rows": 8,
+    "flagged_rate": 0.6666666666666666,
+    "mean_z_score": 4.705491425744646,
+    "mean_green_fraction": 0.4116179709683412,
+    "mean_words": 111.41666666666667,
+    "errors": 0
+  },
+  {
+    "variant": "watermark_delta_4",
+    "watermark_enabled": true,
+    "delta": 4.0,
+    "rows": 12,
+    "usable_rows": 12,
+    "flagged_rows": 12,
+    "flagged_rate": 1.0,
+    "mean_z_score": 6.140924506277661,
+    "mean_green_fraction": 0.46106949255362073,
+    "mean_words": 111.91666666666667,
+    "errors": 0
+  },
+  {
+    "variant": "watermark_delta_5",
+    "watermark_enabled": true,
+    "delta": 5.0,
+    "rows": 12,
+    "usable_rows": 12,
+    "flagged_rows": 12,
+    "flagged_rate": 1.0,
+    "mean_z_score": 6.88862505250138,
+    "mean_green_fraction": 0.48660868296048615,
+    "mean_words": 109.66666666666667,
+    "errors": 0
+  }
+]
